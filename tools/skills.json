@@ -1,0 +1,110 @@
+{
+  "_": "Проверенный набор навыков для проектов кита. Ставит tools/install_skills.py. Каждый репозиторий прочитан целиком на закреплённом коммите (MyBrand, 10.12.2026), согласие человека на автоматическую установку этого списка 15.12.2026. Менять commit только после чтения разницы (reference/skills.md, «Обновление»). exclude: пути внутри папки навыка, которые не копируются; extra: файлы из корня репозитория.",
+  "kit": ["web-router", "web-brief", "web-art-direction", "web-assets", "web-motion", "web-qa", "web-site", "web-scroll-story", "web-3d-scene", "web-map", "web-game"],
+  "repos": [
+    {
+      "id": "gsap",
+      "url": "https://github.com/greensock/gsap-skills",
+      "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "license": "MIT",
+      "skills": [
+        {"name": "gsap-core", "path": "skills/gsap-core"},
+        {"name": "gsap-timeline", "path": "skills/gsap-timeline"},
+        {"name": "gsap-scrolltrigger", "path": "skills/gsap-scrolltrigger"},
+        {"name": "gsap-react", "path": "skills/gsap-react"},
+        {"name": "gsap-performance", "path": "skills/gsap-performance"},
+        {"name": "gsap-plugins", "path": "skills/gsap-plugins"},
+        {"name": "gsap-utils", "path": "skills/gsap-utils"},
+        {"name": "gsap-frameworks", "path": "skills/gsap-frameworks"}
+      ]
+    },
+    {
+      "id": "anthropic",
+      "url": "https://github.com/anthropics/skills",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "license": "Apache-2.0",
+      "skills": [
+        {"name": "frontend-design", "path": "skills/frontend-design"},
+        {"name": "webapp-testing", "path": "skills/webapp-testing", "note": "scripts/with_server.py и examples/*.py официальные, сами по себе не запускаются"}
+      ]
+    },
+    {
+      "id": "vercel",
+      "url": "https://github.com/vercel-labs/agent-skills",
+      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "license": "MIT",
+      "skills": [
+        {"name": "web-design-guidelines", "path": "skills/web-design-guidelines"},
+        {"name": "react-best-practices", "path": "skills/react-best-practices"}
+      ]
+    },
+    {
+      "id": "taste",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+      "license": "MIT",
+      "skills": [
+        {
+          "name": "taste-skill",
+          "path": "skills/taste-skill",
+          "exclude": ["scripts", "assets", "references/gate.md", "references/perf.md", "references/photos.md"],
+          "extra": ["LICENSE"],
+          "note": "Без хука Stop (запускал их gate.mjs), без scripts/ (запуск Chrome, сеть, запись файлов) и assets/ (36 МБ, внутри .mjs). Команды node <skill>/scripts/... не работают, проверки по web-qa. Расходится с китом: Google Fonts и CDN в палитрах, без Lenis, кириллица в парах шрифтов не проверена. Где расходится, главнее кит."
+        }
+      ]
+    },
+    {
+      "id": "mengto",
+      "url": "https://github.com/MengTo/Skills",
+      "commit": "3c5b2449343f1f7b6694cbb945ef62b5aefa995d",
+      "license": "MIT",
+      "skills": [
+        {"name": "no-ai-design-slop", "path": "agent-skills/ui/no-ai-design-slop", "exclude": ["agents"], "extra": ["LICENSE"]},
+        {"name": "audit-ai-design-slop", "path": "agent-skills/ui/audit-ai-design-slop", "exclude": ["agents"], "extra": ["LICENSE"], "note": "ссылается на ../no-ai-design-slop/ARTICLE.md, ставится вместе с ним"},
+        {"name": "build-awwwards-quality-sites", "path": "agent-skills/web-design/build-awwwards-quality-sites", "exclude": ["agents"], "extra": ["LICENSE"], "note": "не применять Aura.build, Iconify с CDN и генерацию картинок их сервисом; «Lenis или Locomotive» у нас «Lenis или ничего»"},
+        {"name": "build-threejs-scroll-worlds", "path": "agent-skills/web-design/build-threejs-scroll-worlds", "exclude": ["agents", "demo", "references/scroll-conductor.js"], "extra": ["LICENSE"], "note": "без demo/ (3,7 МБ, чужой храм Kage) и кода scroll-conductor.js; браузер Codex в проверках заменяем на Playwright"},
+        {"name": "optimize-web-animations", "path": "agent-skills/codex/optimize-web-animations", "exclude": ["agents", "demo"], "extra": ["LICENSE"], "note": "шаги про браузер Codex и коммиты через GIT_INDEX_FILE не применять"},
+        {"name": "iterate-until-verified", "path": "agent-skills/codex/iterate-until-verified", "exclude": ["agents"], "extra": ["LICENSE"], "note": "субагентов разворачивать умеренно"}
+      ]
+    },
+    {
+      "id": "emil",
+      "url": "https://github.com/emilkowalski/skills",
+      "commit": "17a34418ac3085aa806f09be5669100ad13117a5",
+      "license": "MIT",
+      "skills": [
+        {"name": "emil-design-eng", "path": "skills/emil-design-eng"},
+        {"name": "animate", "path": "skills/animate"},
+        {"name": "choreograph", "path": "skills/choreograph"},
+        {"name": "review-animations", "path": "skills/review-animations"},
+        {"name": "break-ui", "path": "skills/break-ui", "note": "висят ссылки на неустановленные improve-animations, find-animation-opportunities, pick-ui-library, remove-animations, prototype; clip-path, filter, height в рецептах сверх правила «transform и opacity» на первом экране не применять"}
+      ]
+    },
+    {
+      "id": "three-agent",
+      "url": "https://github.com/emalorenzo/three-agent-skills",
+      "commit": "f950f95ae3b13581546e6d6d8b2f88a08eb3e577",
+      "license": "MIT (в package.json и SKILL.md, файла LICENSE нет)",
+      "skills": [
+        {"name": "r3f-best-practices", "path": "skills/r3f-best-practices", "note": "в SKILL.md перечислено больше правил, чем файлов в rules/; Zustand в примерах версии 4"},
+        {"name": "three-best-practices", "path": "skills/three-best-practices"}
+      ]
+    },
+    {
+      "id": "threejs",
+      "url": "https://github.com/cloudai-x/threejs-skills",
+      "commit": "0e181866f095b5f06d005133876e926515390d95",
+      "license": "MIT",
+      "skills": [
+        {"name": "threejs-react-three-fiber", "path": "skills/threejs-react-three-fiber"},
+        {"name": "threejs-performance", "path": "skills/threejs-performance"},
+        {"name": "threejs-shaders", "path": "skills/threejs-shaders"},
+        {"name": "threejs-interaction", "path": "skills/threejs-interaction", "note": "ленивую загрузку, замену без WebGL и reduced-motion не покрывает, это из кита; Draco и HDR из drei тянут CDN, держать у себя"}
+      ]
+    }
+  ],
+  "never": [
+    {"repo": "https://github.com/Ga14ctic/awwwards-skill", "why": "тянет набор чужих пакетов, идея конвейера уже есть в ките"},
+    {"repo": "https://github.com/EnzeD/r3f-skills", "why": "лицензия не указана"}
+  ]
+}
